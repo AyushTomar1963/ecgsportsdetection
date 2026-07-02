@@ -1,0 +1,10 @@
+{
+  "name": "pitching-biomechanics-api",
+  "private": true,
+  "scripts": {
+    "dev:api": "uvicorn app.main:app --reload --port 8000",
+    "dev:ui": "npm run dev --prefix frontend",
+    "build:ui": "npm run build --prefix frontend",
+    "dev": "echo Run dev:api and dev:ui in separate terminals"
+  }
+}
